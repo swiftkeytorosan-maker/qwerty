@@ -34,15 +34,11 @@ const sumOfDigitsInString = (str3) => {
     return sum;
 };
 //5
-const checkChars = (str4, targett, replacement) => {
-    if (!str.includes(targett)) {
-        return 'Error';
+const checkChars = (str1, ad, lf) => {
+    if (str1.includes(ad)) {
+        return str1.replace(ad, lf);
+    } else {
+        return ('Eror')
     }
-    
-    let result = '';
-    for (let i = 0; i < str4.length; i++) {
-        result += str4[i] === targett ? replacement : str4[i];
-    }
-    return result;
-};
-//qWSAQWSAQAQAAwergwer
+}
+
